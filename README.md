@@ -17,6 +17,9 @@ endpoints.
   (`Usage/`, `UsageWidgets/`, `WidgetsShared/`, `Shared/`, `Packages/`,
   `Usage.xcodeproj/`, `UsageTests/`, `.github/ci/`); `testflight.yml`
   signs and uploads on pushes to `main` that change the app sources.
+- Linux (no Mac): `ios-sim build`, `ios-sim run` (installs, launches and
+  screenshots on the shared `iphone-duo` simulator) and `ios-sim test` via
+  simbox/x86sim; settings in `.ios-sim`.
 - Xcode 26 or later: copy `Config.local.xcconfig.example` to
   `Config.local.xcconfig`, set your own Team ID (`DEVELOPMENT_TEAM`), open
   `Usage.xcodeproj` and run the `Usage` scheme. Both targets need the App
