@@ -1,0 +1,4 @@
+# Local builds and simulator runs on Linux with ios-sim (dotfiles; `ios-sim help`).
+SCHEME=Usage
+# Unsigned simulator builds need the local xcconfig to exist (as in CI).
+PREBUILD='[ -f Config.local.xcconfig ] || printf "DEVELOPMENT_TEAM =\n" > Config.local.xcconfig'
